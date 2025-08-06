@@ -1,0 +1,20 @@
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoringService.exe.config
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoringService.exe
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoringService.pdb
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\Dotools.dll
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\Dotools.pdb
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoringService.csproj.AssemblyReference.cache
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoringService.csproj.CoreCompileInputs.cache
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMoni.D9C65049.Up2Date
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoringService.exe
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoringService.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Debug\FileMonitoringService.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Debug\Dotools.dll
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Debug\Dotools.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Debug\FileMonitoringService.csproj.AssemblyReference.cache
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Debug\FileMonitoringService.csproj.CoreCompileInputs.cache
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Debug\FileMoni.D9C65049.Up2Date
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Debug\FileMonitoringService.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Debug\FileMonitoringService.exe.config
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Debug\FileMonitoringService.exe
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Debug\FileMonitoringService.exe

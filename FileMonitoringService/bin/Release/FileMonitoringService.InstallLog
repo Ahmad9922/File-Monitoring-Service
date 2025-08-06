@@ -1,0 +1,13 @@
+﻿Installing assembly 'C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.InstallLog
+   assemblypath = C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe
+Installing service FileMonitoringService...
+Service FileMonitoringService has been successfully installed.
+Creating EventLog source FileMonitoringService in log Application...
+Committing assembly 'C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.InstallLog
+   assemblypath = C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe

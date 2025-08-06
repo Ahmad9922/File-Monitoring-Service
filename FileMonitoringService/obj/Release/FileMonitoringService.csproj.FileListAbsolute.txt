@@ -1,0 +1,10 @@
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe.config
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.exe
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\FileMonitoringService.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\Dotools.dll
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\bin\Release\Dotools.pdb
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Release\FileMonitoringService.csproj.AssemblyReference.cache
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Release\FileMonitoringService.csproj.CoreCompileInputs.cache
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Release\FileMoni.D9C65049.Up2Date
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Release\FileMonitoringService.exe
+C:\Users\أحمد\source\repos\FileMonitoringService\FileMonitoringService\obj\Release\FileMonitoringService.pdb

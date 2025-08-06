@@ -1,0 +1,10 @@
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoring.exe.config
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoring.exe
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\FileMonitoring.pdb
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\Dotools.dll
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\bin\Debug\Dotools.pdb
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoring.csproj.AssemblyReference.cache
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoring.csproj.CoreCompileInputs.cache
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMoni.3AEA396F.Up2Date
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoring.exe
+E:\Users\الجميع\Desktop\Programming\C#\Windows Services\FileMonitoring\obj\Debug\FileMonitoring.pdb
